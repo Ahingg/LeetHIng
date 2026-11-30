@@ -1,6 +1,6 @@
 class Cashier {
 public:
-    map<int, double> check;
+    unordered_map<int, double> check;
     double disc;
     int n, cnt = 0;
     Cashier(int N, int discount, vector<int>& products, vector<int>& prices) {
@@ -16,7 +16,7 @@ public:
         double total = 0;
         int size = product.size();
         cnt++;
-        for(int i = 0; i < product.size(); i++) {
+        for(int i = 0; i < size; i++) {
             total += (check[product[i]]) * ((double)amount[i]);
         }   
         double d = ((cnt % n) == 0) ? disc : 1.0;
