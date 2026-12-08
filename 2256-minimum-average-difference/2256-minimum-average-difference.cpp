@@ -13,9 +13,10 @@ public:
             suff -= nums[i];
             int avg1 = pref / (i+1);
             int avg2 = (i + 1 == n) ? 0 : suff / (n-i-1);
-
-            if(abs(avg1 - avg2) < minVal) {
-                minVal = abs(avg1 - avg2);
+            int diff = abs(avg1 - avg2);
+            if(diff == 0) return i;
+            if(diff < minVal) {
+                minVal = diff;
                 ans = i;
             }
         }
