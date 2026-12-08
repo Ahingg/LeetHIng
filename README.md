@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/Ahingg/LeetHIng/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ahingg/LeetHIng/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2232-adding-spaces-to-a-string](https://github.com/Ahingg/LeetHIng/tree/master/2232-adding-spaces-to-a-string) |
+| [2256-minimum-average-difference](https://github.com/Ahingg/LeetHIng/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ahingg/LeetHIng/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ahingg/LeetHIng/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Ahingg/LeetHIng/tree/master/2452-words-within-two-edits-of-dictionary) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Ahingg/LeetHIng/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/Ahingg/LeetHIng/tree/master/1872-stone-game-viii) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Ahingg/LeetHIng/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
+| [2256-minimum-average-difference](https://github.com/Ahingg/LeetHIng/tree/master/2256-minimum-average-difference) |
 | [2615-sum-of-distances](https://github.com/Ahingg/LeetHIng/tree/master/2615-sum-of-distances) |
 | [2906-construct-product-matrix](https://github.com/Ahingg/LeetHIng/tree/master/2906-construct-product-matrix) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Ahingg/LeetHIng/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
