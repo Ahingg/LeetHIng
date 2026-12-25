@@ -581,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Ahingg/LeetHIng/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ahingg/LeetHIng/tree/master/0628-maximum-product-of-three-numbers) |
 | [0670-maximum-swap](https://github.com/Ahingg/LeetHIng/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/Ahingg/LeetHIng/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Ahingg/LeetHIng/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/Ahingg/LeetHIng/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/Ahingg/LeetHIng/tree/master/0836-rectangle-overlap) |
@@ -770,6 +771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/Ahingg/LeetHIng/tree/master/0110-balanced-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Ahingg/LeetHIng/tree/master/0672-bulb-switcher-ii) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Ahingg/LeetHIng/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/Ahingg/LeetHIng/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ahingg/LeetHIng/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -852,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ahingg/LeetHIng/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/Ahingg/LeetHIng/tree/master/0190-reverse-bits) |
 | [0401-binary-watch](https://github.com/Ahingg/LeetHIng/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/Ahingg/LeetHIng/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Ahingg/LeetHIng/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Ahingg/LeetHIng/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/Ahingg/LeetHIng/tree/master/0868-binary-gap) |
@@ -895,6 +898,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Ahingg/LeetHIng/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Ahingg/LeetHIng/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Ahingg/LeetHIng/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ahingg/LeetHIng/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ahingg/LeetHIng/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
